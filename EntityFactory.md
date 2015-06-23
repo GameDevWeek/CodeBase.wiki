@@ -67,6 +67,7 @@ Initialize the factory like this:
 
 ## Component Factories
 A simple ComponentFactory might look like this:
+(Remember this must be publicly available in the same package or a subpackage as the second parameter to the EntityFactory)
 
     public class RenderTextureComponentFactory extends ComponentFactory<EntityFactoryParam> {
 
