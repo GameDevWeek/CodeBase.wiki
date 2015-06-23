@@ -36,7 +36,7 @@ This project contains the following helpers:
 * Physics helper (Ashley ECS classes, builders, debug renderer, etc.)
 * Scene Animator (For fancy credits animations and possibly intro / outro sequences)
     * Loads simple JSON files.
-* Settings helper classes
+* Settings helper classes [[Examples](https://github.com/Lusito/GameDevWeek/wiki/Settings)]
 * State and transition helpers
 * Tiled map renderer
 * Several more small utilities and helpers
