@@ -53,14 +53,17 @@ These should be inside of a class like this:
     }
 
 ## The EntityFactory
-    // Create these members inside of your Game class:
+Create these members inside of your Game class:
+
     private final EntityFactoryParam factoryParam = new EntityFactoryParam();
     private final EntityFactory<EntityFactoryParam> entityFactory = new EntityFactory("data/json/entities.json", Game.class);
 
-    // Initialize the factory like this:
+The second parameter is a class that can be used as a reference to find factories in subpackages. This is done to avoid hardcoded string literals.
+
+Initialize the factory like this:
+
     entityFactory.init(engine, assetManager);
 
-The second parameter to the constructor is a class that can be used as a reference to find factories in subpackages. This is done to avoid hardcoded string literals.
 
 ## Component Factories
 A simple ComponentFactory might look like this:
