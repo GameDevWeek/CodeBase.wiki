@@ -39,4 +39,6 @@ This project contains the following helpers:
 * Settings helper classes [[Examples](https://github.com/Lusito/GameDevWeek/wiki/Settings)]
 * State and transition helpers
 * Tiled map renderer
+* Helpers to load entity and component definitions from a JSON file. 
+    * Creates entities and components using supplied factories [[Examples](https://github.com/Lusito/GameDevWeek/wiki/EntityFactory)]
 * Several more small utilities and helpers
