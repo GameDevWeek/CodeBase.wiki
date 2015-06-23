@@ -33,7 +33,7 @@ This project contains the following helpers:
 * Developer Console Interface for Scene2D
 * Input helper & Hotkey manager
 * Menu manager
-* Physik helper (Ashley ECS classes, Builder, Debug Renderer, etc.)
+* Physics helper (Ashley ECS classes, Builder, Debug Renderer, etc.)
 * Scene Animator (For fancy credits animations and possibly intro / outro sequences)
     * Loads simple JSON files.
 * Settings helfer classes
