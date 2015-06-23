@@ -35,7 +35,7 @@ The JSON is a simple map from key to object:
 As you can see, each entity definition object has two members:
 * meta
     * This is a map from key to (int, float, boolean or string)
-    * Use it to store information about the entity that does not belong to any component, like spawn-frequency.
+    * Use it to store information about the entity that does not belong to any component, like spawn-frequency or maybe a description.
 * components
     * This is a map from key to object, where object can contain exactly the same values as meta.
     * Each component to be added can define its construction parameters here.
