@@ -92,7 +92,7 @@ si = SoundEmitter.playGlobal(sound, loop);
 si = SoundEmitter.playGlobal(sound, loop, x, y, z);
 
 //  Update the global emitter
-SountEmitter.updateGlobal();
+SoundEmitter.updateGlobal();
 
 // Dispose the global emitters resources
 SoundEmitter.disposeGlobal();
