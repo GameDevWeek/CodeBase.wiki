@@ -20,7 +20,7 @@ Welcome to the GameDevWeek wiki!
 This project contains the following helpers:
 * A.I. BehaviourTree
 * Developer Console Framework
-* NetCode (TCP)
+* NetCode (TCP/UDP)
 * Tiled Map Loader (TMX)
 * A couple of more small utilities.
 
