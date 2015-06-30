@@ -1,0 +1,6 @@
+* Framework: [LibGDX](https://github.com/libgdx/libgdx/wiki)
+* Entity Component System: [Ashley](https://github.com/libgdx/ashley/wiki)
+* Logging Framework: [SL4J](http://www.slf4j.org/) with [Logback] (http://logback.qos.ch/)
+* XML Parser: [XStream](http://x-stream.github.io/)
+* JSON Parser: [Jackson](http://wiki.fasterxml.com/JacksonHome)
+* Build System: [Maven](https://maven.apache.org/)
