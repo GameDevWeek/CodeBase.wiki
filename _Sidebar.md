@@ -1,4 +1,4 @@
-* About
+* [About](https://github.com/Lusito/GameDevWeek/wiki)
     * [Used Technologies](https://github.com/Lusito/GameDevWeek/wiki/Thirdparty)
     * [Packages/Projects in this repository](https://github.com/Lusito/GameDevWeek/wiki/Projects)
 * Tutorials & Examples
