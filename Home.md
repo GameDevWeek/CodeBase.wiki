@@ -28,7 +28,7 @@ This project contains the following helpers:
 ## Commons GDX
 This project contains the following helpers:
 
-* Helpers to load assets
+* Helpers to load assets (images, animations, sounds, etc.) [[Examples](https://github.com/Lusito/GameDevWeek/wiki/AssetManagerX)]
 * Music and sound manager for easy sound positioning, etc. [[Examples](https://github.com/Lusito/GameDevWeek/wiki/Audio)]
 * Several orthogonal cameras
 * Developer Console Interface for Scene2D
