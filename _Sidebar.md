@@ -4,8 +4,9 @@
     * [Used Technologies](https://github.com/Lusito/GameDevWeek/wiki/Thirdparty)
     * [Packages/Projects](https://github.com/Lusito/GameDevWeek/wiki/Projects)
 * __Tutorials & Examples__
-    * [AssetManagerX](https://github.com/Lusito/GameDevWeek/wiki/AssetManagerX)
-    * [Audio](https://github.com/Lusito/GameDevWeek/wiki/Audio)
-    * [EntityFactory](https://github.com/Lusito/GameDevWeek/wiki/EntityFactory)
-    * [Settings](https://github.com/Lusito/GameDevWeek/wiki/Settings)
+    * [[Package Structure]]
+    * [[AssetManagerX]]
+    * [[Audio]]
+    * [[EntityFactory]]
+    * [[Settings]]
     * [More](https://github.com/Lusito/GameDevWeek/wiki/Projects)
