@@ -21,4 +21,4 @@ You are of course free to adapt this, as long as it helps structuring your code.
 ### Want to see this in action?
 If you want to see how this looks in an actual game, check out the [Survival of the Fattest](https://github.com/Lusito/GameDevWeek/tree/survival-of-the-fattest) branch.
 
-This is a fully featured network game I use to try show off new Code when applicable. It was a GDW Game from summer 2012, but has since been heavily rewritten to serve as an example for good practices and newest technologies.
+This is a fully featured network game I use to show off new Code when applicable. It was a GDW Game from summer 2012, but has since been heavily rewritten to serve as an example for good practices and newest technologies.
