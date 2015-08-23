@@ -6,7 +6,7 @@ You are of course free to adapt this, as long as it helps structuring your code.
     - `component` Components
       - `factories` Factories for components
     - `contactlisteners` Physix contact listeners
-    - `data` Raw Data objects (Classes (which are not components) or enums that contain data, but no logic)
+    - `data` Raw data objects (Enums or Classes (not components) that contain data but no logic)
     - `datagrams` Datagram classes for NetCode
     - `interfaces` Interfaces (in case you need any)
     - `systems` System classes. For bigger games, create sub-packages like this:
