@@ -33,7 +33,7 @@ The JSON is a simple map from key to object:
 }
 ```
 
-Check out a fully features JSON file [here](https://github.com/Lusito/GameDevWeek/blob/survival-of-the-fattest/gdx-sotf/src/main/resources/data/json/entities.json)
+Check out a fully features JSON file [here](https://github.com/GameDevWeek/GDW-2012-SS/blob/master/gdx-sotf/src/main/resources/data/json/entities.json)
 
 As you can see, each entity definition object has two members:
 * meta
@@ -45,7 +45,7 @@ As you can see, each entity definition object has two members:
     * If a component does not need parameters, the object still needs to exist.
 
 # The code
-Check out fully featured factories [here](https://github.com/Lusito/GameDevWeek/tree/survival-of-the-fattest/gdx-sotf/src/main/java/de/hochschuletrier/gdw/ss12/game/components/factories)
+Check out fully featured factories [here](https://github.com/GameDevWeek/GDW-2012-SS/blob/master/gdx-sotf/src/main/java/de/hochschuletrier/gdw/ss12/game/components/factories)
 
 ## The EntityFactory parameters
 First of all, your component factories might need some parameters to create an entity.
