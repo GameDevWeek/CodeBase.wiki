@@ -2,7 +2,7 @@
 LibGDX uses an [[AssetManager](https://github.com/libgdx/libgdx/wiki/Managing-your-assets)] to load resources.
 But you still need to tell it manually what to load etc. AssetManagerX extends AssetManager to allow loading resouce lists from JSON files.
 
-Note that calling loadAssetList, etc. only prepares the loading. The actual loading takes place during the loading screen so the game won't freeze until done (see [LoadGameState](https://github.com/Lusito/GameDevWeek/blob/master/gdx-test/src/main/java/de/hochschuletrier/gdw/ss14/states/LoadGameState.java)).
+Note that calling loadAssetList, etc. only prepares the loading. The actual loading takes place during the loading screen so the game won't freeze until done (see [LoadGameState](https://github.com/GameDevWeek/CodeBase/blob/master/gdx-test/src/main/java/de/hochschuletrier/gdw/ss14/states/LoadGameState.java)).
 
 ## Creating an instance:
 ```java
