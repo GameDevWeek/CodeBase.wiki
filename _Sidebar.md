@@ -5,6 +5,7 @@
     * [Packages/Projects](https://github.com/Lusito/GameDevWeek/wiki/Projects)
 * __Tutorials & Examples__
     * [[Package Structure]]
+    * [[Creating a new Project]]
     * [[AssetManagerX]]
     * [[Audio]]
     * [[EntityFactory]]
