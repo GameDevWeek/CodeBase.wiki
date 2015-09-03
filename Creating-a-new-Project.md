@@ -27,6 +27,12 @@ If you are just a participant, this is not for you.
 3. Build and run it to see if everything still works.
 4. Commit & Push your changes
 
+## Finish up
+
+1. Initialize Gitflow and create a develop branch.
+2. Commit & Push your changes
+3. Add participants as contributors to the project
+
 ## Create a new Project for the Game once you have a working title for it
 
 1. Create a folder for the new game.. for example gdx-the-longest-yard
