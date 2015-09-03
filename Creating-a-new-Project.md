@@ -32,7 +32,7 @@ If you are just a participant, this is not for you.
 1. Create a folder for the new game.. for example gdx-the-longest-yard
 2. Copy the contents of GDX-Test to this folder
 3. Open the copied pom.xml in this folder.
-4. change the `<artifactId>` accordingly.
+4. change the `<artifactId>` and the `<name>` tag accordingly.
 5. Strip any code and resources from this project that is not needed anymore.
 6. Build and run it to see if everything still works.
 7. Commit & Push your changes
