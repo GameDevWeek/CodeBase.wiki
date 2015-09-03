@@ -1,4 +1,4 @@
-# Table of contents
+# Wiki Content
 
 * __[About](https://github.com/Lusito/GameDevWeek/wiki)__
     * [Used Technologies](https://github.com/Lusito/GameDevWeek/wiki/Thirdparty)
