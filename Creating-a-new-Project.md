@@ -12,6 +12,7 @@ If you are just a participant, this is not for you.
 2. Check out a clean copy of the [CodeBase](https://github.com/GameDevWeek/CodeBase) master branch.
 3. Change the URL of your checked out code to the new git repository (see below).
 4. Push the master branch to Github.
+5. You should now see the code in your repository.
 
 ## How to change the URL of a Git Repository in SourceTree:
 1. Open the Menu-Entry repository->Repository Settings
