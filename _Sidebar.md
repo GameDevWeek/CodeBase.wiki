@@ -3,15 +3,24 @@
 * __[About](https://github.com/Lusito/GameDevWeek/wiki)__
     * [Used Technologies](https://github.com/Lusito/GameDevWeek/wiki/Thirdparty)
     * [Packages/Projects](https://github.com/Lusito/GameDevWeek/wiki/Projects)
-* __Tutorials & Examples__
+* __Guides for everyone__
     * [[Package Structure]]
-    * [[Creating a new Project]]
+    * [[File Structure]]
+    * [[States]]
     * [[Logging]]
     * [[Developer Console]]
     * [[Hotkeys]]
-    * [[JSON Files]]
     * [[AssetManagerX]]
-    * [[Audio]]
     * [[EntityFactory]]
+* __Guides for some__
+    * [[Creating a new Project]]
+    * [[Audio]]
     * [[Settings]]
-    * [More](https://github.com/Lusito/GameDevWeek/wiki/Projects)
+    * [[SortedSubIteratingSystem]]
+    * [[Menu]]
+    * [[JSON Files]]
+    * [[NetCode]]
+    * [[Tiled]]
+    * [[SceneAnimator]]
+    * [[Cameras]]
+* [More Examples](https://github.com/Lusito/GameDevWeek/wiki/Projects)
