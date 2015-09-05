@@ -27,8 +27,11 @@ togglePhysixDebug.unregister();
 ## Further examples
 It's just as easy to just call a member method:
 ```java
-private final Hotkey increaseSpeed = new Hotkey(this::increaseSpeed, Input.Keys.PAGE_UP, HotkeyModifier.CTRL);
-private final Hotkey decreaseSpeed = new Hotkey(this::decreaseSpeed, Input.Keys.PAGE_DOWN, HotkeyModifier.CTRL);
+private final Hotkey increaseSpeed = new Hotkey(this::doIncreaseSpeed, Input.Keys.PAGE_UP, HotkeyModifier.CTRL);
+private final Hotkey decreaseSpeed = new Hotkey(this::doDecreaseSpeed, Input.Keys.PAGE_DOWN, HotkeyModifier.CTRL);
+
+private void doIncreaseSpeed() {/*...*/}
+private void doDecreaseSpeed() {/*...*/}
 ```
 
 Or to toggle a console variable:
