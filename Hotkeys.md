@@ -36,3 +36,11 @@ Or to toggle a console variable:
 private final CVarBool physixDebug = new CVarBool("physix_debug", true, 0, "Draw physix debug");
 private final Hotkey togglePhysixDebug = new Hotkey(() -> physixDebug.toggle(false), Input.Keys.F1, HotkeyModifier.CTRL);
 ```
+
+## Make sure the Hotkey Manager is called!
+The HotkeyManager must be somewhere in the input-processing-call-hierarchy.
+Usually this is already done in the Main project:
+
+```java
+inputMultiplexer.addProcessor(HotkeyManager.getInputProcessor());
+```
