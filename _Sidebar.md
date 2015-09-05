@@ -3,7 +3,7 @@
 * __[About](https://github.com/Lusito/GameDevWeek/wiki)__
     * [Used Technologies](https://github.com/Lusito/GameDevWeek/wiki/Thirdparty)
     * [Packages/Projects](https://github.com/Lusito/GameDevWeek/wiki/Projects)
-* __Guides for everyone__
+* __Guides for Everyone__
     * [[Package Structure]]
     * [[File Structure]]
     * [[States]]
@@ -12,7 +12,7 @@
     * [[Hotkeys]]
     * [[AssetManagerX]]
     * [[EntityFactory]]
-* __Guides for some__
+* __Specialized Guides__
     * [[Creating a new Project]]
     * [[Audio]]
     * [[Settings]]
