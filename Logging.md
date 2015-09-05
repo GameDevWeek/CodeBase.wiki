@@ -1,7 +1,7 @@
 ## What is logging?
 
 Logging is the process of printing messages to a console, a file or similar to help find out what a program is doing or what data it is processing.
-The simplest form of logging is using System.out.println(). You should avoid this for any serious project.
+The simplest form of logging is using System.out.println(). You should AVOID THIS for any serious project:
 * It takes a huge hit on performance.
 * It's hard to filter.
 * It's hard to read what will be printed.
