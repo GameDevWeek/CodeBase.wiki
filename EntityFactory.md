@@ -1,11 +1,11 @@
 A big problem with so many different people trying to create game content is separation.
 Usually we had a huge MapLoader class where everybody was contributing to. This was a huge bottleneck and caused lots of problems.
 
-The following helper classes where created to solve this in a generic way.
+The following helper classes were created to solve this in a generic way.
 
 # The concept of this idea
-The idea is to have json file that contains all information needed to create entities using a string identifier.
-This file will be parsed and when an entity is created, that information will be used to call factories to create the entities and components required.
+The idea is to have a json file that contains all information needed to create entities using a string identifier.
+This file will be parsed and when an entity is created that information will be used to call factories to create the entities and components required.
 
 ## The JSON file
 The JSON is a simple map from key to object:
@@ -33,7 +33,7 @@ The JSON is a simple map from key to object:
 }
 ```
 
-Check out a fully features JSON file [here](https://github.com/GameDevWeek/GDW-2012-SS/blob/master/gdx-sotf/src/main/resources/data/json/entities.json)
+Check out a fully featured JSON file [here](https://github.com/GameDevWeek/GDW-2012-SS/blob/master/gdx-sotf/src/main/resources/data/json/entities.json)
 
 As you can see, each entity definition object has two members:
 * meta
@@ -59,7 +59,7 @@ public class EntityFactoryParam {
 ```
 
 ## The EntityFactory
-Create these members inside of your Game class:
+Create these members in your Game class:
 ```java
 private final EntityFactoryParam factoryParam = new EntityFactoryParam();
 private final EntityFactory<EntityFactoryParam> entityFactory = new EntityFactory("data/json/entities.json", Game.class);
@@ -74,7 +74,7 @@ entityFactory.init(engine, assetManager);
 
 ## Component Factories
 A simple ComponentFactory might look like this:
-(Remember this must be publicly available in the same package or a subpackage as the second parameter to the EntityFactory)
+(Remember: This must be publicly available in the same package or a subpackage as the second parameter to the EntityFactory)
 ```java
 public class RenderTextureComponentFactory extends ComponentFactory<EntityFactoryParam> {
 
