@@ -53,9 +53,11 @@ public class TextureRenderer extends SortedSubIteratingSystem.SubSystem {
 ```
 And finally in the RenderSystem we have to add our sub systems (renderer classes) and let them do the magic in the update function:
 ```java
-public class SortedRenderSystem extends SortedSubIteratingSystem {
+public class RenderSystem extends SortedSubIteratingSystem {
+
 private final static RenderComparator renderComparator = new RenderComparator();
-    public SortedRenderSystem(int priority) {
+
+    public RenderSystem(int priority) {
         super(Family.all(PositionComponent.class, LayerComponent.class).get(), 
               renderComparator, priority);
 
