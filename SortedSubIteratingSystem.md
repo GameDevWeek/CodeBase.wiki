@@ -17,13 +17,13 @@ To render our entities in the correct order we use this component in our compara
 ```java
 private static final class RenderComparator implements Comparator<Entity> {
     @Override
-   public int compare(Entity e1, Entity e2) {
-       LayerComponent l1 = ComponentMappers.layer.get(e1);
-       LayerComponent l2 = ComponentMappers.layer.get(e2);
-            
-       return l1.layer - l2.layer;
-   }
-}
+    public int compare(Entity e1, Entity e2) {
+        LayerComponent l1 = ComponentMappers.layer.get(e1);
+        LayerComponent l2 = ComponentMappers.layer.get(e2);
+             
+        return l1.layer - l2.layer;
+    }
+ }
 ```
 Our RenderSystem has multiple sub systems like TextureRenderer, ParticleRenderer and LightRenderer. All of them extend from an abstract class: The SubSystem:
 ```java
