@@ -55,7 +55,7 @@ And finally in the RenderSystem we have to add our sub systems (renderer classes
 ```java
 public class RenderSystem extends SortedSubIteratingSystem {
 
-private final static RenderComparator renderComparator = new RenderComparator();
+    private final static RenderComparator renderComparator = new RenderComparator();
 
     public RenderSystem(int priority) {
         super(Family.all(PositionComponent.class, LayerComponent.class).get(), 
