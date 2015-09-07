@@ -33,6 +33,8 @@ The JSON is a simple map from key to object:
 }
 ```
 
+Think of these entity definitions as blueprints for your entities.
+
 Check out a fully featured JSON file [here](https://github.com/GameDevWeek/GDW-2012-SS/blob/master/gdx-sotf/src/main/resources/data/json/entities.json)
 
 As you can see, each entity definition object has two members:
@@ -57,6 +59,9 @@ public class EntityFactoryParam {
 	public Game game;
 }
 ```
+
+There will be only one class like this, which is passed to every component factory. Some might call this a "context".
+You can think of it as the parameters you need to create components, like the position where the entity should be spawned or a reference to the game instance.
 
 ## The EntityFactory
 Create these members in your Game class:
