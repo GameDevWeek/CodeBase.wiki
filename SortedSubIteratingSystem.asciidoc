@@ -56,7 +56,8 @@ And finally in the RenderSystem we have to add our sub systems (renderer classes
 public class SortedRenderSystem extends SortedSubIteratingSystem {
 private final static RenderComparator renderComparator = new RenderComparator();
     public SortedRenderSystem(int priority) {
-        super(Family.all(PositionComponent.class, LayerComponent.class).get(), renderComparator, priority);
+        super(Family.all(PositionComponent.class, LayerComponent.class).get(), 
+              renderComparator, priority);
 
         addSubSystem(new TextureRenderer());
         addSubSystem(new ParticleRenderer());
