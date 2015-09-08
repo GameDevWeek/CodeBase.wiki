@@ -75,8 +75,8 @@ These widgets can also make use of [mouse events](https://github.com/GameDevWeek
 So how do you use the MenuManager? It's best to take a look at the [example](https://github.com/GameDevWeek/CodeBase/blob/master/gdx-test/src/main/java/de/hochschuletrier/gdw/ss14/states/MainMenuState.java).
 
 ```java
-    // Parameters: int width, int height, Runnable onEmptyPop
-    private final MenuManager menuManager = new MenuManager(Main.WINDOW_WIDTH, Main.WINDOW_HEIGHT, null);
+// Parameters: int width, int height, Runnable onEmptyPop
+private final MenuManager menuManager = new MenuManager(Main.WINDOW_WIDTH, Main.WINDOW_HEIGHT, null);
 ```
 onEmptyPop will be called, when the user tried to pop a page, but none was available to pop (if you are on the root page and try to pop it).
 This can be used to show the game in case of an ingame menu (see [this example](https://github.com/GameDevWeek/CodeBase/blob/master/gdx-test/src/main/java/de/hochschuletrier/gdw/ss14/states/GameplayState.java))
