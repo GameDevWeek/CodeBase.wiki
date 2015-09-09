@@ -1,4 +1,28 @@
 If you have to iterate over sorted entities in a big system with different subtasks you might want to consider implementing sub systems to divide the work and keep your code readable and maintainable. The [SortedSubIteratingSystem](https://github.com/GameDevWeek/CodeBase/blob/master/gdw-commons-gdx/src/main/java/de/hochschuletrier/gdw/commons/gdx/ashley/SortedSubIteratingSystem.java) will make your life easier by providing the required infrastructure.
+
+# What is a SubSystem?
+The SubSystem is a part of a bigger system to provide related functionality. It is responsible to process a user defined [family of entities](https://github.com/libgdx/ashley/wiki/How-to-use-Ashley#entity-families). 
+
+**Requirements**:
+- Extend the SubSystem class
+- Entity family
+- Definition of a processEntity() function
+
+# What is a SortedSubIteratingSystem?
+The [SortedSubIteratingSystem](https://github.com/GameDevWeek/CodeBase/blob/master/gdw-commons-gdx/src/main/java/de/hochschuletrier/gdw/commons/gdx/ashley/SortedSubIteratingSystem.java) is a subclass of the [SortedIteratingSystem](https://github.com/libgdx/ashley/wiki/Built-in-Entity-Systems#sortediteratingsystem) and encapsulates a collection of SubSystems. It iterates over a sorted user defined family of entities and [delegates](https://en.wikipedia.org/wiki/Delegation_pattern) to the SubSystem with a matching family.
+
+**Note**: The SortedSubIteratingSystem can also perform pre- and/or postprocessing before delegation but make sure to call its super functions (super.update() and super.processEntity()).
+
+**Note**: The family of the SortedSubIteratingSystem is "global" and affects all SubSystems. The family of a SubSystem is a closer definition of its area of responsibility.
+
+**Requirements**:
+- Extend the SortedSubIteratingSystem
+- Entity family
+- Provide a [comparator](https://docs.oracle.com/javase/tutorial/collections/interfaces/order.html) to define the order of the entity collection
+- Use addSubSystem() to add SubSystems
+
+**Note**: The order of addSubSystem() calls defines the order of delegation. If SubSystem A AND B are responsible for family F and A was added before B then A processes the entity first.
+
 # How to use it
 Let’s say we want to create a RenderSystem in a 2D sidescroller.
 
@@ -13,7 +37,7 @@ public class LayerComponent extends Component implements Pool.Poolable {
     }
 }
 ```
-To render our entities in the correct order we use this component in our [comparator](https://docs.oracle.com/javase/tutorial/collections/interfaces/order.html):
+To render our entities in the correct order we use this component in our comparator:
 ```java
 private static final class RenderComparator implements Comparator<Entity> {
     @Override
@@ -25,20 +49,8 @@ private static final class RenderComparator implements Comparator<Entity> {
     }
  }
 ```
-Our RenderSystem has multiple sub systems like TextureRenderer, ParticleRenderer and LightRenderer. All of them extend from an abstract class: The SubSystem:
-```java
-public static abstract class SubSystem {
-    private final Family family;
-
-    public SubSystem(Family family) {
-        this.family = family;
-    }
-
-    public abstract void processEntity(Entity entity, float deltaTime);
-}
-```
-The [entity family]( https://github.com/libgdx/ashley/wiki/How-to-use-Ashley#entity-families) is used here to determine the sub system which is responsible to process the entity of that family.
-So the TextureRender could look like this:
+Our RenderSystem has multiple sub systems like TextureRenderer, ParticleRenderer and LightRenderer.
+The TextureRenderer could look like this:
 ```java
 public class TextureRenderer extends SortedSubIteratingSystem.SubSystem {
     public TextureRenderer() {
@@ -67,8 +79,17 @@ public class RenderSystem extends SortedSubIteratingSystem {
     }
 
     @Override
-    public void update (float deltaTime) {
+    public void processEntity(Entity entity, float deltaTime) {
+    	// Some preprocessing
+    	super.processEntity(entity, deltaTime);
+        // Some postprocessing
+    }
+
+    @Override
+    public void update(float deltaTime) {
+        // Some preprocessing
         super.update(deltaTime); // SubSystems will take care of things
+        // Some postprocessing
     }
 }
 ```
