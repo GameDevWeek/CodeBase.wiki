@@ -1,6 +1,6 @@
 If you have to iterate over sorted entities in a big system with different subtasks you might want to consider implementing sub systems to divide the work and keep your code readable and maintainable. The [SortedSubIteratingSystem](https://github.com/GameDevWeek/CodeBase/blob/master/gdw-commons-gdx/src/main/java/de/hochschuletrier/gdw/commons/gdx/ashley/SortedSubIteratingSystem.java) will make your life easier by providing the required infrastructure.
 
-# What is a SubSystem?
+## What is a SubSystem?
 The SubSystem is a part of a bigger system to provide related functionality. It is responsible to process a user defined [family of entities](https://github.com/libgdx/ashley/wiki/How-to-use-Ashley#entity-families). 
 
 **Requirements**:
@@ -8,7 +8,7 @@ The SubSystem is a part of a bigger system to provide related functionality. It 
 - Entity family
 - Definition of a processEntity() function
 
-# What is a SortedSubIteratingSystem?
+## What is a SortedSubIteratingSystem?
 The [SortedSubIteratingSystem](https://github.com/GameDevWeek/CodeBase/blob/master/gdw-commons-gdx/src/main/java/de/hochschuletrier/gdw/commons/gdx/ashley/SortedSubIteratingSystem.java) is a subclass of the [SortedIteratingSystem](https://github.com/libgdx/ashley/wiki/Built-in-Entity-Systems#sortediteratingsystem) and encapsulates a collection of SubSystems. It iterates over a sorted user defined family of entities and [delegates](https://en.wikipedia.org/wiki/Delegation_pattern) to the SubSystem with a matching family.
 
 **Note**: The SortedSubIteratingSystem can also perform pre- and/or postprocessing before delegation but make sure to call its super functions (super.update() and super.processEntity()).
@@ -23,7 +23,7 @@ The [SortedSubIteratingSystem](https://github.com/GameDevWeek/CodeBase/blob/mast
 
 **Note**: The order of addSubSystem() calls defines the order of delegation. If SubSystem A AND B are responsible for family F and A was added before B then A processes the entity first.
 
-# How to use it
+## How to use it
 Let’s say we want to create a RenderSystem in a 2D sidescroller.
 
 To support multiple layers (background, foreground…) we create a LayerComponent:
