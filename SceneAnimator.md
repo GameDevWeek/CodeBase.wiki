@@ -2,6 +2,11 @@ The SceneAnimator lets you easily create animations for credits. It could theore
 
 The major work you need to do is to create a JSON file that describes everything. The actual code-part is [quite small](https://github.com/GameDevWeek/CodeBase/blob/master/gdx-test/src/main/java/de/hochschuletrier/gdw/ss14/menu/MenuPageCredits.java).
 
+Example Credits:
+* [GDX-Test](https://github.com/GameDevWeek/CodeBase/blob/master/gdx-test/src/main/resources/data/json/credits.json)
+* [Survival of the Fattest](https://github.com/GameDevWeek/GDW-2012-SS/blob/master/gdx-sotf/src/main/resources/data/json/credits.json)
+* [Pneumatic-Man](https://github.com/GameDevWeek/GDW-2014-WS/blob/master/gdx-pneumatic-man/src/main/resources/data/json/credits.json)
+
 # The JSON file structure
 
 This is the basic structure of the JSON file:
