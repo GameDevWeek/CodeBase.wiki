@@ -21,7 +21,7 @@ The [SortedSubIteratingSystem](https://github.com/GameDevWeek/CodeBase/blob/mast
 - Provide a [comparator](https://docs.oracle.com/javase/tutorial/collections/interfaces/order.html) to define the order of the entity collection
 - Use addSubSystem() to add SubSystems
 
-**Note**: The order of addSubSystem() calls defines the order of delegation. If SubSystem A AND B are responsible for family F and A was added before B then A processes the entity first.
+**Note**: The order of addSubSystem() calls defines the order of delegation. If SubSystem A _and_ B are responsible for family F and A was added before B then A processes the entity first.
 
 ## How to use it
 Let’s say we want to create a RenderSystem in a 2D sidescroller.
