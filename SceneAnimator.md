@@ -26,10 +26,10 @@ With this you can put a name on text-styles you want to use.
 A Text-Style is a combination of a color, a font and an alignment:
 
 ```json
-    "textStyles" : {
-        "title": { "color": "F8BB08", "font": "credits-Title-font", "align": "center" },
-        "name": { "color": "FFFFFF", "font": "credits-Name-font", "align": "center" }
-    },
+"textStyles" : {
+	"title": { "color": "F8BB08", "font": "credits-Title-font", "align": "center" },
+	"name": { "color": "FFFFFF", "font": "credits-Name-font", "align": "center" }
+},
 ```
 
 * `color` is a [hex-color](http://www.colorpicker.com/) value in the form [AA]RRGGBB (i.e. AA for alpha is optional)
@@ -43,18 +43,18 @@ You can reference these styles later in the [queues](#queues) section
 With this you can define paths, on which your texts, images or animations will move.
 
 ```json
-    "paths" : {
-        "left": {
-            "type": "linear",
-            "destinations": [
-                {"x": -1200, "y": 18, "speed": 1500 },
-                {"x": 312, "y": 100, "speed": 100 },
-                {"x": 780, "y": 568, "speed": 1500 },
-                {"x": 810, "y": 868, "speed": 1500 }
-            ]
-        },
-        ...
-    },
+"paths" : {
+	"left": {
+		"type": "linear",
+		"destinations": [
+			{"x": -1200, "y": 18, "speed": 1500 },
+			{"x": 312, "y": 100, "speed": 100 },
+			{"x": 780, "y": 568, "speed": 1500 },
+			{"x": 810, "y": 868, "speed": 1500 }
+		]
+	},
+	...
+},
 ```
 
 * `type` can be currently be `linear`. `catmull_rom` ([curved paths](http://www.mvps.org/directx/articles/catmull/)) is on the todo-list.
@@ -69,17 +69,17 @@ This is where everything comes together. Imagine a queue as the director, which 
 Again, you can specify multiple queues and give them names:
 
 ```json
-    "queues": {
-        "texts": {
-            "layer": 0,
-            "time": 0,
-            "next": "...",
-            "finalNext": "...",
-            "items" : [...],
-            "animations": [...]
-        },
-        ...
-    }
+"queues": {
+	"texts": {
+		"layer": 0,
+		"time": 0,
+		"next": "...",
+		"finalNext": "...",
+		"items" : [...],
+		"animations": [...]
+	},
+	...
+}
 ```
 
 * `layer` is a z-index, so you can say which items belong on the foreground and which in the background.
@@ -94,10 +94,10 @@ Again, you can specify multiple queues and give them names:
 
 Example:
 ```json
-            "items" : [
-                { "type": "text", "path" : "text", "group" : "title", "style" : "title_center", "text": "GameDevWeek Codebase", "delay": "0" },
-                ...
-            ],
+"items" : [
+	{ "type": "text", "path" : "text", "group" : "title", "style" : "title_center", "text": "GameDevWeek Codebase", "delay": "0" },
+	...
+],
 ```
 Every item can have the following properties:
 * `type` can be any of text, texture, animation
@@ -125,10 +125,10 @@ This allows to change items at a specified time:
 
 Example:
 ```json
-            "animations": [
-                { "time": 1000, "animation": "type", "animationTime": 80, "group": "btw" },
-                ...
-            ]  
+"animations": [
+	{ "time": 1000, "animation": "type", "animationTime": 80, "group": "btw" },
+	...
+]  
 ```
 
 Every animation can have the following properties:
