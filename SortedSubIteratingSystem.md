@@ -13,7 +13,7 @@ public class LayerComponent extends Component implements Pool.Poolable {
     }
 }
 ```
-To render our entities in the correct order we use this component in our [comparator](http://docs.oracle.com/javase/7/docs/api/java/util/Comparator.html):
+To render our entities in the correct order we use this component in our [comparator](https://docs.oracle.com/javase/tutorial/collections/interfaces/order.html):
 ```java
 private static final class RenderComparator implements Comparator<Entity> {
     @Override
