@@ -13,7 +13,7 @@ public class LayerComponent extends Component implements Pool.Poolable {
     }
 }
 ```
-To render our entities in the correct order we use this component in our comparator:
+To render our entities in the correct order we use this component in our [comparator](http://docs.oracle.com/javase/7/docs/api/java/util/Comparator.html):
 ```java
 private static final class RenderComparator implements Comparator<Entity> {
     @Override
@@ -72,3 +72,5 @@ public class RenderSystem extends SortedSubIteratingSystem {
     }
 }
 ```
+
+The family of the SortedSubIteratingSystem imposes a restriction on all of its SubSystems to only allow entities of that family. In this case the RenderSystem only accepts entities which have a PositionComponent and a LayerComponent.
