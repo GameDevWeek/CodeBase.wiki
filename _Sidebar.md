@@ -23,4 +23,5 @@
     * [[Tiled]]
     * [[SceneAnimator]]
     * [[Cameras]]
+    * [[Physix Helpers]]
 * [[More Examples|Projects]]
