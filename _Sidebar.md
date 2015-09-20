@@ -1,7 +1,7 @@
 # Wiki Content
 
 * __[[About|Home]]__
-    * [[Used Technologies|Thirdparty]]
+    * [[Used Technologies]]
     * [[Packages/Projects|Projects]]
 * __Guides for Everyone__
     * [[Package Structure]]
