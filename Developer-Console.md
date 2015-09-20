@@ -55,11 +55,12 @@ ConsoleCmd dostuff = new ConsoleCmd("dostuff", 0, "Do stuff with parameters", 1)
 ```
 
 ### Autocompletion
-If you want to support autocompletion, you'll need to override this method as well:
+If you want to support autocompletion for the first parameter, you'll need to override this method as well:
 
 ```java
 @Override
 public void complete(String prefix, List<String> results) {
+    // prefix contains the word to be completed.
     final String lowerPrefix = prefix.toLowerCase();
     for (String value: values) {
         if (value.toLowerCase().startsWith(lowerPrefix)) {
