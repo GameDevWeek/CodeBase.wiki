@@ -1,5 +1,5 @@
-We're using Box2D for Physics, which comes with LibGDX.
-You are free to ignore the code of this Page, but we found it helps reducing the workload a lot.
+We're using Box2D for physics, which comes with LibGDX.
+You are free to ignore the classes we provide with this tutorial, but we found it helps reducing the workload a lot.
 
 Commons-GDX contains a couple of Helper classes to get started with physics development:
 * A body component
