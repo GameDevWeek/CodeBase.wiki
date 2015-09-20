@@ -12,25 +12,25 @@ This project contains the following helpers:
 * JSON Reading/Writing Helper [ [Examples](https://github.com/GameDevWeek/CodeBase/tree/master/gdw-examples/src/main/java/de/hochschuletrier/gdw/examples/jackson) ]
 * Developer Console Framework
 * NetCode (TCP/UDP) [ [Examples](https://github.com/GameDevWeek/CodeBase/tree/master/gdw-examples/src/main/java/de/hochschuletrier/gdw/examples/netcode), [Real Game Use](https://github.com/GameDevWeek/GDW-2012-SS/tree/master/gdx-sotf/src/main/java/de/hochschuletrier/gdw/ss12) ]
-* Tiled Map Loader (TMX) [ [[Examples|Tiled]] ]
+* Tiled Map Loader (TMX) [ [[Tutorial|Tiled]] ]
 * A couple of more small utilities.
 
 ## Commons GDX
 This project contains the following helpers:
 
-* Helpers to load assets (images, animations, sounds, etc.) [ [[Examples|AssetManagerX]] ]
-* Music and sound manager for easy sound positioning, etc. [ [[Examples|Audio]] ]
-* Several orthogonal cameras [ [[Examples|Cameras]] ]
-* Developer Console Interface for Scene2D [ [[Examples|Developer Console]] ]
-* Input helper & Hotkey manager [ [[Examples|Hotkeys]] ]
-* Menu manager [ [[Examples|Menu]] ]
-* Physics helper (Ashley ECS classes, builders, debug renderer, etc.) [ [[Examples|Physix Helpers]] ]
-* Scene Animator [ [[Examples|SceneAnimator]] ]
+* Helpers to load assets (images, animations, sounds, etc.) [ [[Tutorial|AssetManagerX]] ]
+* Music and sound manager for easy sound positioning, etc. [ [[Tutorial|Audio]] ]
+* Several orthogonal cameras [ [[Tutorial|Cameras]] ]
+* Developer Console Interface for Scene2D [ [[Tutorial|Developer Console]] ]
+* Input helper & Hotkey manager [ [[Tutorial|Hotkeys]] ]
+* Menu manager [ [[Tutorial|Menu]] ]
+* Physics helper (Ashley ECS classes, builders, debug renderer, etc.) [ [[Tutorial|Physix Helpers]] ]
+* Scene Animator [ [[Tutorial|SceneAnimator]] ]
     * For fancy credits animations and possibly intro / outro sequences
     * Loads simple JSON files.
-* Settings helper classes [ [[Examples|Settings]] ]
-* State and transition helpers [ [[Examples|States]] ]
-* Tiled map renderer [ [[Examples|Tiled]] ]
-* Helpers to load entity and component definitions from a JSON file. [ [[Examples|EntityFactory]] ]
+* Settings helper classes [ [[Tutorial|Settings]] ]
+* State and transition helpers [ [[Tutorial|States]] ]
+* Tiled map renderer [ [[Tutorial|Tiled]] ]
+* Helpers to load entity and component definitions from a JSON file. [ [[Tutorial|EntityFactory]] ]
     * Creates entities and components using supplied factories
 * Several more small utilities and helpers
