@@ -9,7 +9,6 @@
 
 ## Commons
 This project contains the following helpers:
-* A.I. BehaviourTree [ [Examples](https://github.com/GameDevWeek/CodeBase/tree/master/gdw-examples/src/main/java/de/hochschuletrier/gdw/examples/ai/behaviourtree) ]
 * JSON Reading/Writing Helper [ [Examples](https://github.com/GameDevWeek/CodeBase/tree/master/gdw-examples/src/main/java/de/hochschuletrier/gdw/examples/jackson) ]
 * Developer Console Framework
 * NetCode (TCP/UDP) [ [Examples](https://github.com/GameDevWeek/CodeBase/tree/master/gdw-examples/src/main/java/de/hochschuletrier/gdw/examples/netcode), [Real Game Use](https://github.com/GameDevWeek/GDW-2012-SS/tree/master/gdx-sotf/src/main/java/de/hochschuletrier/gdw/ss12) ]
