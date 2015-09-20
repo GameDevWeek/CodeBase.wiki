@@ -1,7 +1,5 @@
 The Developer Console is an [Ingame Console](https://en.wikipedia.org/wiki/Console_%28video_game_CLI%29), through which you can view (and filter) [[Logs|Logging]], as well as enter commands and change variables.
 
-The Base-Code does not need the Inagme-Console, so you could easily write a different interface for it using System.out and System.in or even a UI Library like Swing/JavaFX.
-
 ## How to use the ingame console
 * To toggle the console ingame, press F12.
 * Enter `listcvars` to list all available console variables (cvars)
@@ -24,8 +22,13 @@ Any log you write with [[SL4J|Logging]] will be visible in this console.
 * You can use log_filter to change what log levels will be hidden (use space to separate different log levels).
 * log_height sets the percentage of the window height the console should use.
 
-## How to create a new command
+## How to create a new Command
 ### Simple Example
 ### Autocompletion
-## How to create a new cvar
-### cvar Types
+## How to create a new CVar
+### CVar Types
+### Simple Example
+
+## Extending this code
+
+The Base-Code does not need the Ingame-Console, so you could easily write a different interface for it using System.out and System.in or even a UI Library like Swing/JavaFX. This could be handy for dedicated servers.
