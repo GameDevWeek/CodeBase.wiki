@@ -27,7 +27,35 @@ Any log you write with [[SL4J|Logging]] will be visible in this console.
 ### Autocompletion
 ## How to create a new CVar
 ### CVar Types
+There are different cvar types available:
+* `CVarBool(String name, boolean defaultValue, int flags, String description)`
+   * Can be true or false
+* `CVarInt(String name, int defaultValue, int min, int max, int flags, String description)`
+   * Can be any integer between min and max (inclusive)
+* `CVarFloat(String name, float defaultValue, float min, float max, int flags, String description)`
+   * Can be any float between min and max (inclusive)
+* `CVarEnum(String name, T defaultValue, Class<T> clazz, int flags, String description)`
+   * Can be any of the enums type.
+* `CVarString(String name, String defaultValue, int flags, String description)`
+   * Can be anything that fits in a string.
+
+#### Parameters
+* `name` is the command you enter in the console
+* `description` is shown when using the help command.
+* `clazz` is the enum class (for example `MyEnum.class`)
+* `flags` can be ignored for now (pass 0)
+
 ### Simple Example
+```java
+CVarEnum<SoundEmitter.Mode> emitterMode = new CVarEnum("snd_mode", SoundEmitter.Mode.STEREO, SoundEmitter.Mode.class, 0, "sound mode");
+console.register(emitterMode); // use unregister if you want to remove a cvar
+
+// If you need to react to changes of the variable, add a listener:
+emitterMode.addListener((CVar cvar)-> {
+//...
+    SoundEmitter.setListenerPosition(x, y, z, emitterMode.get());
+});
+```
 
 ## Extending this code
 
