@@ -9,28 +9,29 @@
 
 ## Commons
 This project contains the following helpers:
-* A.I. BehaviourTree [[Examples](https://github.com/GameDevWeek/CodeBase/tree/master/gdw-examples/src/main/java/de/hochschuletrier/gdw/examples/ai/behaviourtree)]
-* JSON Reading/Writing Helper [[Examples](https://github.com/GameDevWeek/CodeBase/tree/master/gdw-examples/src/main/java/de/hochschuletrier/gdw/examples/jackson)]
+* A.I. BehaviourTree [ [Examples](https://github.com/GameDevWeek/CodeBase/tree/master/gdw-examples/src/main/java/de/hochschuletrier/gdw/examples/ai/behaviourtree) ]
+* JSON Reading/Writing Helper [ [Examples](https://github.com/GameDevWeek/CodeBase/tree/master/gdw-examples/src/main/java/de/hochschuletrier/gdw/examples/jackson) ]
 * Developer Console Framework
-* NetCode (TCP/UDP) [[Examples](https://github.com/GameDevWeek/CodeBase/tree/master/gdw-examples/src/main/java/de/hochschuletrier/gdw/examples/netcode)], [[Real Game Use](https://github.com/GameDevWeek/GDW-2012-SS/tree/master/gdx-sotf/src/main/java/de/hochschuletrier/gdw/ss12)]
-* Tiled Map Loader (TMX)
+* NetCode (TCP/UDP) [ [Examples](https://github.com/GameDevWeek/CodeBase/tree/master/gdw-examples/src/main/java/de/hochschuletrier/gdw/examples/netcode), [Real Game Use](https://github.com/GameDevWeek/GDW-2012-SS/tree/master/gdx-sotf/src/main/java/de/hochschuletrier/gdw/ss12) ]
+* Tiled Map Loader (TMX) [ [[Examples|Tiled]] ]
 * A couple of more small utilities.
 
 ## Commons GDX
 This project contains the following helpers:
 
-* Helpers to load assets (images, animations, sounds, etc.) [[Examples](https://github.com/GameDevWeek/CodeBase/wiki/AssetManagerX)]
-* Music and sound manager for easy sound positioning, etc. [[Examples](https://github.com/GameDevWeek/CodeBase/wiki/Audio)]
-* Several orthogonal cameras
-* Developer Console Interface for Scene2D
-* Input helper & Hotkey manager
-* Menu manager
-* Physics helper (Ashley ECS classes, builders, debug renderer, etc.)
-* Scene Animator (For fancy credits animations and possibly intro / outro sequences)
+* Helpers to load assets (images, animations, sounds, etc.) [ [[Examples|AssetManagerX]] ]
+* Music and sound manager for easy sound positioning, etc. [ [[Examples|Audio]] ]
+* Several orthogonal cameras [ [[Examples|Cameras]] ]
+* Developer Console Interface for Scene2D [ [[Examples|Developer Console]] ]
+* Input helper & Hotkey manager [ [[Examples|Hotkeys]] ]
+* Menu manager [ [[Examples|Menu]] ]
+* Physics helper (Ashley ECS classes, builders, debug renderer, etc.) [ [[Examples|Physix Helpers]] ]
+* Scene Animator [ [[Examples|SceneAnimator]] ]
+    * For fancy credits animations and possibly intro / outro sequences
     * Loads simple JSON files.
-* Settings helper classes [[Examples](https://github.com/GameDevWeek/CodeBase/wiki/Settings)]
-* State and transition helpers
-* Tiled map renderer
-* Helpers to load entity and component definitions from a JSON file. 
-    * Creates entities and components using supplied factories [[Examples](https://github.com/GameDevWeek/CodeBase/wiki/EntityFactory)]
+* Settings helper classes [ [[Examples|Settings]] ]
+* State and transition helpers [ [[Examples|States]] ]
+* Tiled map renderer [ [[Examples|Tiled]] ]
+* Helpers to load entity and component definitions from a JSON file. [ [[Examples|EntityFactory]] ]
+    * Creates entities and components using supplied factories
 * Several more small utilities and helpers
