@@ -23,8 +23,52 @@ Any log you write with [[SL4J|Logging]] will be visible in this console.
 * log_height sets the percentage of the window height the console should use.
 
 ## How to create a new Command
-### Simple Example
+### Basic Example
+```java
+ConsoleCmd myCommand = new ConsoleCmd("myCommand", 0, "Do some stuff") {
+    @Override
+    public void execute(List<String> args) {
+// This will be executed on enter.
+    }
+};
+console.register(myCommand); // use unregister if you want to remove a command
+```
+### A command with arguments and a detailed usage text
+
+```java
+ConsoleCmd dostuff = new ConsoleCmd("dostuff", 0, "Do stuff with parameters", 1) { // 1 = minimal arguments
+    @Override
+    public void showUsage() {
+        showUsage("<required param> [optional param]"); // will print as: ""Usage: dostuff <required param> [optional param]"
+    }
+
+    @Override
+    public void execute(List<String> args) {
+        // This will only be called if at least minimal arguments have been entered.
+        // Args.get(0) == command name
+        String param1 = args.get(1);
+        if (args.size() > 2) {
+            String param2 = args.get(2);
+        }
+    }
+};
+```
+
 ### Autocompletion
+If you want to support autocompletion, you'll need to override this method as well:
+
+```java
+@Override
+public void complete(String prefix, List<String> results) {
+    final String lowerPrefix = prefix.toLowerCase();
+    for (String value: values) {
+        if (value.toLowerCase().startsWith(lowerPrefix)) {
+            results.add(value);
+        }
+    }
+}
+```
+
 ## How to create a new CVar
 ### CVar Types
 There are different cvar types available:
