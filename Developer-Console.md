@@ -23,6 +23,15 @@ Any log you write with [[SL4J|Logging]] will be visible in this console.
 * log_height sets the percentage of the window height the console should use.
 
 ## How to create a new Command
+
+#### Constructor Parameters
+`ConsoleCmd(String name, int flags, String description, [int minArguments])`
+
+* `name` is the command you enter in the console
+* `description` is shown when using the help command.
+* `flags` can be ignored for now (pass 0)
+* `minArguments` is optional, and the minimum arguments that need to be passed before this command will be executed
+
 ### Basic Example
 ```java
 ConsoleCmd myCommand = new ConsoleCmd("myCommand", 0, "Do some stuff") {
