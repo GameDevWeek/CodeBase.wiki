@@ -19,6 +19,12 @@ You are of course free to adapt this, as long as it helps keeping things organiz
 
 Create subfolders as you see fit.
 
+# Naming convention:
+Apply the folling naming conventions to avoid problems and to keep things the same way everywhere:
+* lowercase characters
+* english characters and numbers only.
+* separate words by underscore.
+
 ### Want to see this in action?
 Actually, this guideline is too fresh, so it has not been applied to any previous GDW.
 But the last game, [Great Unicorn Massacre](https://github.com/GameDevWeek/GDW-2015-WS/tree/master/gdx-unicorn/src/main/resources/data) was using a file structure quite similar.
