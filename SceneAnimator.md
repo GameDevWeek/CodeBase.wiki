@@ -111,6 +111,7 @@ Every item can have the following properties:
 * `opacity` (float, optional): An opacity value (0 - 1.0)
 * `delay` (int): How many milliseconds after the last item spawn this item should be spawned
 * `x`, `y` (int, optional): If you don't want the item to move along a path, but stay fixed at the position, specify these instead of `path`
+* `flipX`, `flipY` (boolean, optional): Flip texture/animation on x or y axis.
 
 Text items can additionally have the following properties:
 * `style` (string): The text-style, as defined in the [textStyles](#textStyles) section
@@ -148,6 +149,8 @@ Every animation can have the following properties:
       * `untype_instant`: the text will instantly be empty. (useful to hide text until another animation starts)
       * `construct`: All characters of the text will move from random positions(as explained below) to their final positions at the same time.
       * `construct_type`: Same as above, but it will happen one character at a time.
+      * `pause_path`: Stop movement for the given time.
+      * `sound/<any_sound_name>`: Play a sound using its key (from the json file).
 * `group` (string): A group name to specify which item types should be processed by this animation (see the group definition in the [items](#items) section. Use "*" to process all items.
 
 Text animations can additionally have the following properties:
@@ -155,6 +158,7 @@ Text animations can additionally have the following properties:
    * `fade_in`, `fade_out`: The time it takes to fade.
    * `type`, `untype`, `construct_type`: The time it takes to type/untype one character.
    * `construct`: The time it takes to move all characters into place.
+   * `pause_path`: Stop movement for the given time. If `animationTime` is negative, it will wait until sceneAnimator.abortPausePaths() is called. This can be used for example to wait for user input to continue.
 
 Text animations that use construct or construct_type can additionally have the following properties:
 * `minRadius`, `maxRadius` (int)
@@ -171,3 +175,6 @@ The characters will then be positioned randomly at this random radius using a ra
 Furthermore, to make the characters not move in a straight path, you can specify a random curve angle (`minCurveAngle` and `maxCurveAngle`) to create a control point for a [quadratic bezier curve](http://www.deluge.co/?q=benzier-curves).
 
 If you want to, you can create a trail for the characters. i.e. the character will drawn a couple of times. Use `trailMaxSteps` to specify how many additional characters should be rendered and `trailStepTime` to specify how long they should be visible.
+
+# SceneAnimatorListener
+When the animation is completely done (all queues have finished), onSceneEnd of the `SceneAnimatorListener` will be called. This can be used to reset the animation (for credits) or to continue to the game (for intro animations)
