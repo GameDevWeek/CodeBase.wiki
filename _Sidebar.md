@@ -14,6 +14,7 @@
     * [[EntityFactory]]
 * __Specialized Guides__
     * [[Creating a new Project]]
+    * [[File changes without an IDE]]
     * [[Audio]]
     * [[Settings]]
     * [[SortedSubIteratingSystem]]
