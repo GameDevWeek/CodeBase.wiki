@@ -12,6 +12,7 @@
     * [[Hotkeys]]
     * [[AssetManagerX]]
     * [[EntityFactory]]
+    * [[Events]]
 * __Specialized Guides__
     * [[Creating a new Project]]
     * [[Working without an IDE]]
